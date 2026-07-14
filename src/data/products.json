@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Mouse",
+    "price": 15000,
+    "description": "A simple wireless mouse"
+  },
+  {
+    "id": 2,
+    "name": "Mechanical Keyboard",
+    "price": 45000,
+    "description": "A compact mechanical keyboard"
+  }
+]
